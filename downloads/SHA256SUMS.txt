@@ -1,1 +1,1 @@
-05cdee7bb8220f46bfe0104513bace13d02d005bd7537d5d2be3ca6400b34607  site/downloads/prism-cube-1.0.0.apk
+5817e22b57e482c618b208fd3421f2d4a04b461e111d2a2b4c1fd406fa6ba104  downloads/prism-cube-1.0.0.apk
