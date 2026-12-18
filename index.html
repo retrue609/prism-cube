@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>旋光魔方 · Prism Cube — 干净的 3D 魔方练习工具</title>
+  <meta name="description" content="旋光魔方是一款干净的 3D 魔方练习工具：无广告、无内购、无账号、无联网权限。支持 2×2 / 3×3 / 4×4 / 10×10、计时、最佳成绩与逐层微调。">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0a0b0d">
+  <link rel="canonical" href="https://retrue609.github.io/prism-cube/">
+  <link rel="alternate" hreflang="zh-CN" href="https://retrue609.github.io/prism-cube/">
+  <link rel="alternate" hreflang="en" href="https://retrue609.github.io/prism-cube/en/">
+  <link rel="alternate" hreflang="x-default" href="https://retrue609.github.io/prism-cube/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="旋光魔方 · Prism Cube">
+  <meta property="og:title" content="旋光魔方 · Prism Cube — 干净的 3D 魔方练习工具">
+  <meta property="og:description" content="无广告、无内购、无账号、无联网权限。2×2 到 10×10，安静地练魔方。">
+  <meta property="og:url" content="https://retrue609.github.io/prism-cube/">
+  <meta property="og:image" content="https://retrue609.github.io/prism-cube/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>try{var t=localStorage.getItem('prismcube.site.theme');if(t==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="旋光魔方 · 首页">
+        <img class="brand__icon" src="assets/icon-192.png" width="36" height="36" alt="">
+        <span class="brand__name">旋光魔方<span class="brand__latin">PRISM CUBE</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#screens">画面</a>
+        <a href="#clean">干净</a>
+        <a href="#download">下载</a>
+        <a href="privacy.html">隐私</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="切换到浅色模式" title="切换到浅色模式">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8 8.5 8.5 0 1 0 20.2 14.6Z"></path></svg>
+        </button>
+        <a class="icon-btn lang-btn" href="en/" hreflang="en" lang="en" aria-label="Switch to English" title="English">EN</a>
+        <a class="icon-btn" href="https://github.com/retrue609/prism-cube" target="_blank" rel="noopener" aria-label="在 GitHub 上打开旋光魔方" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .6C5.7.6.5 5.8.5 12.2c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.7 2.7 1.2 3.4.9.1-.7.4-1.2.8-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.7.2 2.9.1 3.2.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6a11.6 11.6 0 0 0 7.9-10.9C23.5 5.8 18.3.6 12 .6Z"></path></svg>
+        </a>
+        <a class="btn btn-primary btn-small header-download" href="#download">下载</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">3D CUBE PRACTICE</p>
+        <h1 class="hero__title" id="hero-title">旋光魔方</h1>
+        <span class="hero__title-latin">PRISM CUBE</span>
+        <p class="hero__lede">一个干净的 3D 魔方练习工具。<br><strong>没有广告，没有内购，没有账号，没有联网权限。</strong></p>
+        <div class="hero__actions">
+          <a class="btn btn-primary" href="downloads/prism-cube-1.0.0.apk" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg>
+            下载 Android 版
+            <span class="btn-meta">0.85 MB</span>
+          </a>
+          <a class="btn btn-ghost" href="#features">看看它有什么</a>
+        </div>
+        <p class="hero__meta"><span>Android 8.0+</span><span>完全离线</span><span>0 项系统权限</span><span>v1.0.0</span></p>
+      </div>
+
+      <div class="hero__visual">
+        <div class="float-tag float-tag--a">0 广告</div>
+        <figure class="phone">
+          <img src="assets/screenshots/main-dark.webp" width="780" height="1688" alt="旋光魔方深色主题主界面：3×3 魔方、计时器与打乱按钮">
+        </figure>
+        <div class="float-tag float-tag--b">0 联网权限</div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="trust" role="list" aria-label="四个零">
+        <div class="trust__item" role="listitem"><strong>0</strong> 广告</div>
+        <div class="trust__item" role="listitem"><strong>0</strong> 内购</div>
+        <div class="trust__item" role="listitem"><strong>0</strong> 联网权限</div>
+        <div class="trust__item" role="listitem"><strong>0</strong> 账号</div>
+      </div>
+    </div>
+
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <div class="section-head">
+        <p class="eyebrow">WHAT IT DOES</p>
+        <h2 id="features-title">把魔方转回纯色。<br>剩下的，它不打扰你。</h2>
+        <p>从 2×2 到 10×10；从第一转到最佳成绩。该有的都有，不该有的都没有。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature__num">01</span>
+          <h3>2×2 → 10×10</h3>
+          <p>从热身到 10×10，四种阶数随时切换。2×2 练手，3×3 和 4×4 进阶，10×10 留给耐心。</p>
+        </article>
+        <article class="feature">
+          <span class="feature__num">02</span>
+          <h3>逐层微调</h3>
+          <p>10×10 的贴纸太密？选轴、选层、选方向，精确转动任意一层，不再和手指较劲。</p>
+        </article>
+        <article class="feature">
+          <span class="feature__num">03</span>
+          <h3>计时 · 步数 · 最佳</h3>
+          <p>打乱后第一转才开始计时；还原时自动停表。每个阶数各自记录最佳成绩。</p>
+        </article>
+        <article class="feature">
+          <span class="feature__num">04</span>
+          <h3>深色 / 浅色</h3>
+          <p>深色适合夜里安静地练，浅色适合白天。主题选择只存在这台手机上。</p>
+        </article>
+        <article class="feature">
+          <span class="feature__num">05</span>
+          <h3>画面调节</h3>
+          <p>饱和度、色温、亮度、对比度四个滑杆实时预览；流畅、均衡、精细三档画质。</p>
+        </article>
+        <article class="feature">
+          <span class="feature__num">06</span>
+          <h3>完全离线</h3>
+          <p>没有联网权限，飞行模式也能练。不需要登录，不收集数据，没有广告 SDK。</p>
+        </article>
+      </div>
+      <p class="features-note">音效、震动反馈、降低动态效果都可以单独关闭；所有设置仅保存在本机。</p>
+    </section>
+
+    <section class="screens" id="screens" aria-labelledby="screens-title">
+      <div class="wrap section">
+        <div class="section-head">
+          <p class="eyebrow">A CLOSER LOOK</p>
+          <h2 id="screens-title">安静地转。</h2>
+          <p>深色与浅色，3×3 与 10×10，逐层微调与玩法教程。所有截图都来自实际应用。</p>
+        </div>
+
+        <div class="screens-track">
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/screenshots/main-dark.webp" width="780" height="1688" alt="3×3 魔方，深色主题"></div>
+            <figcaption>3×3 · 深色</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/screenshots/ten-10x10.webp" width="780" height="1688" alt="打乱后的 10×10 魔方，深色主题"></div>
+            <figcaption>10×10 · 打乱</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/screenshots/layers-10x10.webp" width="780" height="1688" alt="10×10 逐层微调面板：选择转轴、层号与方向"></div>
+            <figcaption>10×10 · 逐层微调</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/screenshots/main-light.webp" width="780" height="1688" alt="3×3 魔方，浅色主题"></div>
+            <figcaption>3×3 · 浅色</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/screenshots/tutorial.webp" width="780" height="1688" alt="旋光魔方玩法教程面板"></div>
+            <figcaption>玩法教程</figcaption>
+          </figure>
+        </div>
+        <p class="screens-note">手机上可以左右滑动查看全部截图；桌面端五张一起展示。</p>
+      </div>
+    </section>
+
+    <section class="clean" id="clean" aria-labelledby="clean-title">
+      <div class="wrap clean-grid">
+        <div class="clean__copy">
+          <p class="eyebrow">CLEAN BY DESIGN</p>
+          <h2 id="clean-title">干净不是卖点，<br>是底线。</h2>
+          <blockquote>手机里的工具，<br>不该先看三十秒广告才有资格用。</blockquote>
+          <p>我做旋光魔方，是因为受够了：一个简单的魔方工具，要注册账号、开会员、看广告、交出一堆权限。于是这个应用不申请任何系统权限，不联网、不登录、不收集数据，也没有广告 SDK。</p>
+          <p>它只做一件事：把你手上的魔方，安静地转回纯色。</p>
+        </div>
+
+        <div>
+          <ul class="zero-list" aria-label="干净清单">
+            <li><span>广告</span><strong>0</strong></li>
+            <li><span>内购</span><strong>0</strong></li>
+            <li><span>账号</span><strong>0</strong></li>
+            <li><span>联网权限</span><strong>0</strong></li>
+            <li><span>分析 / 统计 SDK</span><strong>0</strong></li>
+            <li><span>系统权限</span><strong>0</strong></li>
+          </ul>
+          <p class="clean-note">安装后可以在「设置 → 应用 → 旋光魔方 → 权限」里检查：那里应该是空的。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="download" aria-labelledby="download-title">
+      <div class="download-card">
+        <div>
+          <p class="eyebrow">DOWNLOAD</p>
+          <h2 id="download-title">把它装到手机上。</h2>
+          <p class="download-card__lead">Android 8.0 及以上。建议使用系统浏览器下载；安装包约 0.85 MB，完全离线。</p>
+          <div class="download-actions">
+            <a class="btn btn-primary" href="downloads/prism-cube-1.0.0.apk" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg>
+              下载 APK · v1.0.0
+            </a>
+            <button class="btn btn-ghost" type="button" data-copy="#sha256">复制 SHA-256</button>
+          </div>
+          <div class="hash-row">
+            <span>SHA-256</span>
+            <code id="sha256">05cdee7bb8220f46bfe0104513bace13d02d005bd7537d5d2be3ca6400b34607</code>
+          </div>
+          <details class="install">
+            <summary>安装时遇到提示？</summary>
+            <ol>
+              <li>在下载提示里选择「下载」，不要用微信 / QQ 内置浏览器打开 APK 链接。</li>
+              <li>若系统提示「未知来源」或「不允许安装未知应用」，允许这次的来源（浏览器或文件管理器）安装即可。</li>
+              <li>安装后直接打开，不需要联网，也不需要登录。</li>
+              <li>建议先核对上面的 SHA-256；不建议从第三方下载站获取这个安装包。</li>
+            </ol>
+          </details>
+        </div>
+
+        <aside class="download-side" aria-label="版本信息">
+          <dl class="spec-list">
+            <div><dt>版本</dt><dd>1.0.0</dd></div>
+            <div><dt>更新</dt><dd>2026-12-17</dd></div>
+            <div><dt>大小</dt><dd>0.85 MB</dd></div>
+            <div><dt>系统</dt><dd>Android 8.0+</dd></div>
+            <div><dt>权限</dt><dd>0 项</dd></div>
+            <div><dt>联网</dt><dd>无</dd></div>
+            <div><dt>价格</dt><dd>免费</dd></div>
+            <div><dt>广告 / 内购</dt><dd>无</dd></div>
+          </dl>
+          <p class="spec-note">Android 8.0 是安装下限；如系统 WebView 过旧，应用会提示更新而不是白屏。界面使用本地 WebView 与 Three.js 渲染，不需要联网加载资源。</p>
+          <div class="release-notes">
+            <h3>v1.0.0 初版</h3>
+            <ul>
+              <li>2×2 / 3×3 / 4×4 / 10×10 四种阶数</li>
+              <li>10×10 逐层微调面板</li>
+              <li>打乱、计时、步数、每阶最佳成绩</li>
+              <li>深色 / 浅色主题与画面调节</li>
+              <li>音效、震动、降低动态效果</li>
+              <li>零权限、完全离线、无广告</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="feedback-title">
+      <div class="feedback">
+        <div>
+          <p class="eyebrow">FEEDBACK</p>
+          <h2 id="feedback-title">发现 bug，或者想要什么？</h2>
+          <p>这是一个个人项目，没有客服团队，也没有工单系统。去 GitHub Issues 说一声，看到会回。</p>
+        </div>
+        <a class="btn btn-ghost" href="https://github.com/retrue609/prism-cube/issues" target="_blank" rel="noopener">打开 GitHub Issues</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/icon-192.png" width="30" height="30" alt="">
+          <p><strong>旋光魔方 · Prism Cube</strong>干净的 3D 魔方练习工具。</p>
+        </div>
+        <div class="footer-links">
+          <a href="privacy.html">隐私声明</a>
+          <a href="https://github.com/retrue609/prism-cube" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/retrue609/prism-cube/issues" target="_blank" rel="noopener">反馈</a>
+          <a href="privacy.html#third-party">第三方组件</a>
+        </div>
+      </div>
+      <div class="footer-note">
+        <span>© 2026 旋光魔方 · 个人项目</span>
+        <span>没有广告，没有统计脚本，没有 Cookie。主题选择只存在你的浏览器本地。</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>

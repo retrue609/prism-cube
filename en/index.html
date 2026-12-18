@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>Prism Cube — A Clean 3D Cube Practice Tool</title>
+  <meta name="description" content="Prism Cube is a clean 3D cube practice tool: no ads, no in-app purchases, no account, no internet permission. Supports 2×2 / 3×3 / 4×4 / 10×10, timer, best times and layer fine-tune.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0a0b0d">
+  <link rel="canonical" href="https://retrue609.github.io/prism-cube/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://retrue609.github.io/prism-cube/">
+  <link rel="alternate" hreflang="en" href="https://retrue609.github.io/prism-cube/en/">
+  <link rel="alternate" hreflang="x-default" href="https://retrue609.github.io/prism-cube/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Prism Cube">
+  <meta property="og:title" content="Prism Cube — A Clean 3D Cube Practice Tool">
+  <meta property="og:description" content="No ads, no in-app purchases, no account, no internet permission. From 2×2 to 10×10, practice quietly.">
+  <meta property="og:url" content="https://retrue609.github.io/prism-cube/en/">
+  <meta property="og:image" content="https://retrue609.github.io/prism-cube/assets/og-image-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>try{var t=localStorage.getItem('prismcube.site.theme');if(t==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Prism Cube · Home">
+        <img class="brand__icon" src="../assets/icon-192.png" width="36" height="36" alt="">
+        <span class="brand__name">Prism Cube<span class="brand__latin">旋光魔方</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#screens">Screens</a>
+        <a href="#clean">Clean</a>
+        <a href="#download">Download</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" title="Switch to light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8 8.5 8.5 0 1 0 20.2 14.6Z"></path></svg>
+        </button>
+        <a class="icon-btn lang-btn" href="../" hreflang="zh-CN" lang="zh-CN" aria-label="Switch to Chinese" title="中文">中文</a>
+        <a class="icon-btn" href="https://github.com/retrue609/prism-cube" target="_blank" rel="noopener" aria-label="Open Prism Cube on GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .6C5.7.6.5 5.8.5 12.2c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.7 2.7 1.2 3.4.9.1-.7.4-1.2.8-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.7.2 2.9.1 3.2.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6a11.6 11.6 0 0 0 7.9-10.9C23.5 5.8 18.3.6 12 .6Z"></path></svg>
+        </a>
+        <a class="btn btn-primary btn-small header-download" href="#download">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">3D CUBE PRACTICE</p>
+        <h1 class="hero__title" id="hero-title">Prism Cube</h1>
+        <span class="hero__title-latin">旋光魔方</span>
+        <p class="hero__lede">A clean 3D cube practice tool.<br><strong>No ads. No in-app purchases. No account. No internet permission.</strong></p>
+        <div class="hero__actions">
+          <a class="btn btn-primary" href="../downloads/prism-cube-1.0.0.apk" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg>
+            Download for Android
+            <span class="btn-meta">0.85 MB</span>
+          </a>
+          <a class="btn btn-ghost" href="#features">See what it does</a>
+        </div>
+        <p class="hero__meta"><span>Android 8.0+</span><span>Fully offline</span><span>0 permissions</span><span>v1.0.0</span></p>
+      </div>
+
+      <div class="hero__visual">
+        <div class="float-tag float-tag--a">0 ads</div>
+        <figure class="phone">
+          <img src="../assets/screenshots/main-dark.webp" width="780" height="1688" alt="Prism Cube dark main screen: a 3×3 cube, timer and scramble button">
+        </figure>
+        <div class="float-tag float-tag--b">0 internet permission</div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="trust" role="list" aria-label="Four zeros">
+        <div class="trust__item" role="listitem"><strong>0</strong> Ads</div>
+        <div class="trust__item" role="listitem"><strong>0</strong> In-app purchases</div>
+        <div class="trust__item" role="listitem"><strong>0</strong> Network permission</div>
+        <div class="trust__item" role="listitem"><strong>0</strong> Account</div>
+      </div>
+    </div>
+
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <div class="section-head">
+        <p class="eyebrow">WHAT IT DOES</p>
+        <h2 id="features-title">Turn it back to solid colors.<br>Nothing else bothers you.</h2>
+        <p>From 2×2 to 10×10; from your first turn to your best time. Everything it should have — and nothing it shouldn’t.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature__num">01</span>
+          <h3>2×2 → 10×10</h3>
+          <p>Four sizes, switch anytime. 2×2 to warm up, 3×3 and 4×4 to progress, 10×10 for patience.</p>
+        </article>
+        <article class="feature">
+          <span class="feature__num">02</span>
+          <h3>Layer fine-tune</h3>
+          <p>10×10 stickers too dense? Pick an axis, a layer and a direction to turn any single layer precisely.</p>
+        </article>
+        <article class="feature">
+          <span class="feature__num">03</span>
+          <h3>Timer · Moves · Best</h3>
+          <p>The clock starts on your first turn after a scramble and stops when solved. Best times are kept per size.</p>
+        </article>
+        <article class="feature">
+          <span class="feature__num">04</span>
+          <h3>Dark / Light</h3>
+          <p>Dark for quiet nights, light for daytime. The theme choice stays on this phone.</p>
+        </article>
+        <article class="feature">
+          <span class="feature__num">05</span>
+          <h3>Picture controls</h3>
+          <p>Saturation, temperature, brightness and contrast with live preview; three quality levels: Smooth, Balanced, Detailed.</p>
+        </article>
+        <article class="feature">
+          <span class="feature__num">06</span>
+          <h3>Fully offline</h3>
+          <p>No internet permission, so it works in airplane mode. No sign-in, no data collection, no ad SDKs.</p>
+        </article>
+      </div>
+      <p class="features-note">Sound, haptics and reduced motion can be turned off individually. All settings stay on this device.</p>
+    </section>
+
+    <section class="screens" id="screens" aria-labelledby="screens-title">
+      <div class="wrap section">
+        <div class="section-head">
+          <p class="eyebrow">A CLOSER LOOK</p>
+          <h2 id="screens-title">Turn quietly.</h2>
+          <p>Dark and light, 3×3 and 10×10, layer fine-tune and the tutorial. Every screenshot is from the actual app.</p>
+        </div>
+
+        <div class="screens-track">
+          <figure class="shot">
+            <div class="shot__frame"><img src="../assets/screenshots/main-dark.webp" width="780" height="1688" alt="3×3 cube in dark theme"></div>
+            <figcaption>3×3 · Dark</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot__frame"><img src="../assets/screenshots/ten-10x10.webp" width="780" height="1688" alt="Scrambled 10×10 cube in dark theme"></div>
+            <figcaption>10×10 · Scrambled</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot__frame"><img src="../assets/screenshots/layers-10x10.webp" width="780" height="1688" alt="10×10 layer fine-tune panel: choose axis, layer and direction"></div>
+            <figcaption>10×10 · Layer fine-tune</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot__frame"><img src="../assets/screenshots/main-light.webp" width="780" height="1688" alt="3×3 cube in light theme"></div>
+            <figcaption>3×3 · Light</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot__frame"><img src="../assets/screenshots/tutorial.webp" width="780" height="1688" alt="Prism Cube tutorial panel"></div>
+            <figcaption>Tutorial</figcaption>
+          </figure>
+        </div>
+        <p class="screens-note">Swipe sideways on a phone to see all screenshots; all five appear on desktop.</p>
+      </div>
+    </section>
+
+    <section class="clean" id="clean" aria-labelledby="clean-title">
+      <div class="wrap clean-grid">
+        <div class="clean__copy">
+          <p class="eyebrow">CLEAN BY DESIGN</p>
+          <h2 id="clean-title">Clean isn’t a selling point.<br>It’s the baseline.</h2>
+          <blockquote>A tool on your phone<br>shouldn’t make you watch thirty seconds of ads before you can use it.</blockquote>
+          <p>I made Prism Cube because I was tired of it: even a simple cube tool wants you to register, subscribe, watch ads and hand over a pile of permissions. So this app requests no system permissions, makes no network connections, has no sign-in, collects no data, and ships with no ad SDKs.</p>
+          <p>It does one thing: quietly turns your cube back to solid colors.</p>
+        </div>
+
+        <div>
+          <ul class="zero-list" aria-label="Clean list">
+            <li><span>Ads</span><strong>0</strong></li>
+            <li><span>In-app purchases</span><strong>0</strong></li>
+            <li><span>Account</span><strong>0</strong></li>
+            <li><span>Network permission</span><strong>0</strong></li>
+            <li><span>Analytics / tracking SDKs</span><strong>0</strong></li>
+            <li><span>System permissions</span><strong>0</strong></li>
+          </ul>
+          <p class="clean-note">After installing, check Settings → Apps → Prism Cube → Permissions: it should be empty.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="download" aria-labelledby="download-title">
+      <div class="download-card">
+        <div>
+          <p class="eyebrow">DOWNLOAD</p>
+          <h2 id="download-title">Put it on your phone.</h2>
+          <p class="download-card__lead">Android 8.0 or newer. Use your system browser to download; the APK is about 0.85 MB and works fully offline.</p>
+          <div class="download-actions">
+            <a class="btn btn-primary" href="../downloads/prism-cube-1.0.0.apk" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg>
+              Download APK · v1.0.0
+            </a>
+            <button class="btn btn-ghost" type="button" data-copy="#sha256">Copy SHA-256</button>
+          </div>
+          <div class="hash-row">
+            <span>SHA-256</span>
+            <code id="sha256">05cdee7bb8220f46bfe0104513bace13d02d005bd7537d5d2be3ca6400b34607</code>
+          </div>
+          <details class="install">
+            <summary>Seeing a prompt during install?</summary>
+            <ol>
+              <li>When prompted, choose Download. Don’t open the APK link inside WeChat / QQ’s built-in browser.</li>
+              <li>If Android says “Unknown sources” or “Install unknown apps”, allow this source (your browser or file manager) for this install.</li>
+              <li>Open the app after installing. No network or sign-in is needed.</li>
+              <li>Verify the SHA-256 above first. Avoid third-party download sites.</li>
+            </ol>
+          </details>
+        </div>
+
+        <aside class="download-side" aria-label="Version info">
+          <dl class="spec-list">
+            <div><dt>Version</dt><dd>1.0.0</dd></div>
+            <div><dt>Updated</dt><dd>2026-12-17</dd></div>
+            <div><dt>Size</dt><dd>0.85 MB</dd></div>
+            <div><dt>Requires</dt><dd>Android 8.0+</dd></div>
+            <div><dt>Permissions</dt><dd>0</dd></div>
+            <div><dt>Network</dt><dd>None</dd></div>
+            <div><dt>Price</dt><dd>Free</dd></div>
+            <div><dt>Ads / IAP</dt><dd>None</dd></div>
+          </dl>
+          <p class="spec-note">Android 8.0 is the minimum. If your system WebView is too old, the app shows an update prompt instead of a blank screen. The UI renders locally with WebView and Three.js — no network assets.</p>
+          <div class="release-notes">
+            <h3>v1.0.0 — first release</h3>
+            <ul>
+              <li>2×2 / 3×3 / 4×4 / 10×10</li>
+              <li>10×10 layer fine-tune panel</li>
+              <li>Scramble, timer, moves, best time per size</li>
+              <li>Dark / light themes and picture controls</li>
+              <li>Sound, haptics, reduced motion</li>
+              <li>Zero permissions, fully offline, no ads</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="feedback-title">
+      <div class="feedback">
+        <div>
+          <p class="eyebrow">FEEDBACK</p>
+          <h2 id="feedback-title">Found a bug, or want something?</h2>
+          <p>This is a personal project — no support team, no ticket system. Open a GitHub Issue and I’ll take a look.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://github.com/retrue609/prism-cube/issues" target="_blank" rel="noopener">Open GitHub Issues</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="../assets/icon-192.png" width="30" height="30" alt="">
+          <p><strong>Prism Cube · 旋光魔方</strong>A clean 3D cube practice tool.</p>
+        </div>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="https://github.com/retrue609/prism-cube" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/retrue609/prism-cube/issues" target="_blank" rel="noopener">Feedback</a>
+          <a href="privacy.html#third-party">Third-party notices</a>
+        </div>
+      </div>
+      <div class="footer-note">
+        <span>© 2026 Prism Cube · Personal project</span>
+        <span>No ads, no tracking scripts, no cookies. Your theme choice stays in your browser.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/site.js" defer></script>
+</body>
+</html>
